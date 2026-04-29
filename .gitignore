@@ -1,0 +1,24 @@
+# Data
+data/raw/
+*.csv
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Environments
+.venv/
+*.conda
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+models/*.pt
+models/*.bin
+
+# OS
+.DS_Store
