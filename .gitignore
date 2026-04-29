@@ -22,3 +22,5 @@ models/*.bin
 
 # OS
 .DS_Store
+models/distilbert_complaints/model.safetensors
+models/distilbert_complaints/model.safetensors
