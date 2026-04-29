@@ -24,3 +24,8 @@ models/*.bin
 .DS_Store
 models/distilbert_complaints/model.safetensors
 models/distilbert_complaints/model.safetensors
+models/lstm_model.pt
+models/word2vec.model
+models/word2idx.pkl
+data/processed/X_train_w2v.npy
+data/processed/X_test_w2v.npy
